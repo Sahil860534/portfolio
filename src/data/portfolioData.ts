@@ -44,6 +44,30 @@ export const skillsData: SkillGroup[] = [
 
 export const projectsData: Project[] = [
   {
+    id: "stockflow-inventory",
+    title: "Inventory Management System (StockFlow)",
+    tagline: "Warehouse Control Tower with ASP.NET Core 8, EF Core & ADO.NET",
+    category: "Full Stack & .NET",
+    shortDescription: "A full-stack ASP.NET Core 8 inventory platform featuring a Control Tower dashboard, role-based access (Admin/Manager/Staff), dual EF Core + ADO.NET data layers, atomic stock transactions, and a 9-layer security middleware pipeline.",
+    problem: "Manual spreadsheets and unguarded CRUD updates lead to negative stock balances, missing audit trails, and inconsistent inventory counts across multiple staff roles.",
+    solution: "Engineered a dual data-access ASP.NET Core 8 MVC & REST API platform using Entity Framework Core migrations for schema consistency and parameterized ADO.NET transactions for atomic stock movements and SQL analytics.",
+    technologies: ["C#", "ASP.NET Core 8", "Entity Framework Core", "ADO.NET", "SQLite", "RBAC Auth", "REST API", "Swagger", "xUnit"],
+    keyFeatures: [
+      "Role-Based Access Control (Admin, Manager, Staff) with PBKDF2 password hashing and secure cookie auth",
+      "Dual data access: EF Core async CRUD + migrations paired with atomic ADO.NET stock ledger transactions",
+      "Custom 9-stage security middleware pipeline (Global Exception, Correlation ID, CSP, Rate Limiting, Audit Logging)",
+      "Interactive Control Tower UI with SVG health gauge, table/card switcher, Ctrl+K command palette, dark mode, and live header probe"
+    ],
+    myContribution: [
+      "Designed the full-stack ASP.NET Core 8 MVC + REST API architecture with Swagger/OpenAPI documentation",
+      "Implemented EF Core migrations with check constraints, unique indexes, and ADO.NET atomic SQL transaction guards",
+      "Built the custom middleware pipeline, CSV formula-safe export, and 5 passing xUnit/WebApplicationFactory integration tests"
+    ],
+    githubUrl: "https://github.com/Sahil860534/StockFlow-Inventory-Management",
+    featured: true,
+    isLiveGithub: true
+  },
+  {
     id: "invoice-management",
     title: "Invoice Management System (InvoiceOS)",
     tagline: "Full-Stack Invoice & Payment Platform with ASP.NET Core 8 & React",
